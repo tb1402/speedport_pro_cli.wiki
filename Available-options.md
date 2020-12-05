@@ -1,4 +1,4 @@
-`
+```
 -h, --help:            show help message and exit
 
 -v, --version:         show version number and exit
@@ -41,4 +41,4 @@
                        u -> unclassified
                        You can choose multiple options, they must be separated with a comma.
                        E.g. -slf in w (show only entries related to wifi events) or -slf ex "dh,wui" to exclude entries related to DHCP and webui login attempts.
-`
+```
