@@ -1,1 +1,1 @@
-To learn more about the usage see 
+To learn more about the usage see [Available options](./Available-options)
